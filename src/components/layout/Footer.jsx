@@ -7,6 +7,7 @@ const legalLinks = [
   { label: 'Terms & Conditions', to: '/terms' },
   { label: 'Disclaimer', to: '/disclaimer' },
   { label: 'Cookie Policy', to: '/cookie-policy' },
+  { label: 'Client Policies', to: '/client-policies' },
 ];
 
 const socials = [

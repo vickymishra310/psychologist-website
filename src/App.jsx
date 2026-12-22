@@ -15,6 +15,7 @@ import PrivacyPolicy from '@/pages/PrivacyPolicy';
 import Terms from '@/pages/Terms';
 import Disclaimer from '@/pages/Disclaimer';
 import CookiePolicy from '@/pages/CookiePolicy';
+import ClientPolicies from '@/pages/ClientPolicies';
 import NotFound from '@/pages/NotFound';
 
 const pageMetadata = {
@@ -62,6 +63,10 @@ const pageMetadata = {
     title: `Cookie Policy | ${site.name}`,
     description: 'See what browser storage and analytics this website currently uses and how to manage the notice preference.',
   },
+  '/client-policies': {
+    title: `Client Policies and Guidelines | ${site.name}`,
+    description: 'Review counselling policies for confidentiality, sessions, appointments, payment, communication, and client responsibilities.',
+  },
 };
 
 function RouteMetadata() {
@@ -105,6 +110,7 @@ export default function App() {
           <Route path="/terms" element={<Terms />} />
           <Route path="/disclaimer" element={<Disclaimer />} />
           <Route path="/cookie-policy" element={<CookiePolicy />} />
+          <Route path="/client-policies" element={<ClientPolicies />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Layout>

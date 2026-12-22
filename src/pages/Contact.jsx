@@ -11,7 +11,7 @@ const contactDetails = [
   { Icon: Mail, label: 'Email', value: site.email, href: `mailto:${site.email}` },
   { Icon: Phone, label: 'Phone', value: site.phone, href: `tel:${site.phone.replace(/\s/g, '')}` },
   { Icon: MapPin, label: 'Location', value: site.location, href: undefined },
-  { Icon: Clock, label: 'Response time', value: 'Usually within 24 hours', href: undefined },
+  { Icon: Clock, label: 'Response time', value: 'Within 24–48 working hours, excluding weekends and public holidays', href: undefined },
 ];
 
 const socials = [

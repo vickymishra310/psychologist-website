@@ -234,7 +234,7 @@ export const faqs = [
   {
     question: 'How long are sessions?',
     answer:
-      'Individual counselling sessions are 50 minutes. Couples counselling sessions are 90 minutes.',
+      'Each session lasts approximately 50 minutes unless otherwise communicated.',
   },
   {
     question: 'Are sessions in person or online?',
@@ -249,7 +249,7 @@ export const faqs = [
   {
     question: 'How much do sessions cost?',
     answer:
-      'Individual counselling is ₹1,000 for a 50-minute session. Couples counselling is ₹2,000 for a 90-minute session. Career counselling is ₹1,000 per session. Eligible students may receive a 20% concession, subject to verification. Package details will be shared once confirmed.',
+      'Session fees and package details will be shared before booking. A 15% discount is available for students under 21 with a valid student ID. A government-issued ID may also be requested for age verification, where applicable. Required documents must be submitted before payment to receive the discount.',
   },
   {
     question: 'Do you offer a free initial call?',
@@ -259,7 +259,7 @@ export const faqs = [
   {
     question: 'What if I need to cancel or reschedule?',
     answer:
-      'At least 24 hours’ notice is required to cancel or reschedule. A cancellation with less notice or a missed session may be non-refundable. If the practitioner cancels, you can choose to reschedule or receive a full refund.',
+      'Please give at least 12 hours’ notice to cancel or reschedule. Requests made with less notice and missed appointments without prior notice are considered a completed session and are non-refundable. If the practitioner needs to reschedule because of unforeseen circumstances, an alternative appointment will be offered at the earliest mutually convenient time.',
   },
   {
     question: 'Who is counselling for?',
@@ -271,7 +271,11 @@ export const faqs = [
   },
   {
     question: 'How do I pay?',
-    answer: 'Full payment is required in advance to confirm an appointment. Online payment methods will be shared when booking details are confirmed.',
+    answer: 'Payment is required to confirm your appointment. Session fees and any package details will be shared before booking.',
+  },
+  {
+    question: 'How should I contact the practice between sessions?',
+    answer: 'WhatsApp, email, and phone calls are for appointment scheduling, brief administrative communication, or sharing resources when appropriate. Therapy-related discussions take place during scheduled sessions. Please avoid sending sensitive or crisis-related information through these channels. Replies are usually within 24–48 working hours, excluding weekends and public holidays.',
   },
   {
     question: 'I am not sure therapy is for me. Can I still reach out?',

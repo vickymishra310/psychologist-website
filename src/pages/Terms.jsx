@@ -7,7 +7,7 @@ export default function Terms() {
       title="Terms & Conditions"
       eyebrow="Legal"
       updated="22 December 2026"
-      intro="These terms outline the agreement between us regarding the use of this website and the psychological services I provide."
+      intro="These terms explain website use and direct clients to the Client Policies & Guidelines for counselling arrangements."
       sections={[
         {
           heading: 'Use of this website',
@@ -31,7 +31,7 @@ export default function Terms() {
             <>
               <p>Engaging in therapy constitutes an agreement to the following:</p>
               <ul>
-                <li>Individual counselling sessions are 50 minutes; couples counselling sessions are 90 minutes.</li>
+                <li>Each counselling session lasts approximately 50 minutes unless otherwise communicated.</li>
                 <li>Career counselling supports career exploration, decision-making and guidance. It does not include job placement or recruitment.</li>
                 <li>Online counselling is available to clients within India. In-person counselling is available in Ahmedabad, Gujarat.</li>
                 <li>Services are currently intended for adults and young adults aged 18–40; services are not offered to minors or people outside this age range.</li>
@@ -45,9 +45,9 @@ export default function Terms() {
           body: (
             <>
               <p>
-                Individual counselling costs ₹1,000 per 50-minute session. Couples counselling costs ₹2,000 per 90-minute session. Career counselling costs ₹1,000 per session.
+                Session fees and package details are shared before booking. Payment is required to confirm an appointment. Any applicable therapy package is valid for six months from purchase and is non-transferable.
               </p>
-              <p>Full payment is required in advance to confirm an appointment. Online payment details will be provided when booking. Eligible students may receive a 20% concession, subject to verification. Packages are planned; package prices and discounts will be shared once confirmed.</p>
+              <p>A 15% student discount is available to students under 21 with a valid student ID. A government-issued ID may also be requested for age verification, where applicable. The discount cannot be applied retrospectively if required documents are not submitted before payment.</p>
             </>
           ),
         },
@@ -55,9 +55,7 @@ export default function Terms() {
           heading: 'Cancellations and rescheduling',
           body: (
             <p>
-              At least 24 hours’ notice is required for cancellations or rescheduling. Cancellations made
-              with less than 24 hours’ notice and missed sessions may be non-refundable. If the
-              practitioner cancels, clients will be offered rescheduling or a full refund.
+              Please provide at least 12 hours’ notice to cancel or reschedule. Requests made less than 12 hours before the appointment and missed sessions without prior notice are considered a completed session and are non-refundable. If the practitioner needs to reschedule because of unforeseen circumstances, an alternative appointment will be offered at the earliest mutually convenient time.
             </p>
           ),
         },
@@ -65,8 +63,7 @@ export default function Terms() {
           heading: 'Confidentiality',
           body: (
             <p>
-              All sessions are confidential within the limits described in the Privacy Policy and
-              professional guidelines. This will be discussed in full during our first session.
+              Please review the <a href="/client-policies" className="link-quiet">Client Policies &amp; Guidelines</a> for confidentiality limits, session expectations, communication, and other counselling policies.
             </p>
           ),
         },
