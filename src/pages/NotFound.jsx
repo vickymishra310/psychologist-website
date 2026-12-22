@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Home, ArrowLeft } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
 import Button from '@/components/ui/Button';
+import { site } from '@/data/site';
 
 export default function NotFound() {
   return (
@@ -31,7 +32,7 @@ export default function NotFound() {
             className="inline-flex items-center gap-2 rounded-full px-6 py-4 text-sm font-medium text-ink-800 ring-1 ring-ink-900/15 transition-all hover:bg-cream-50"
           >
             <ArrowLeft className="h-4 w-4" />
-            Contact Nikhitha Chaudhary
+            Contact {site.name}
           </Link>
         </Reveal>
       </div>

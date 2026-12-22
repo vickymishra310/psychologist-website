@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Instagram, Linkedin, Youtube, MessageCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Instagram, Linkedin, Youtube, AtSign } from 'lucide-react';
 import { site, navLinks } from '@/data/site';
 
 const legalLinks = [
@@ -13,7 +13,7 @@ const socials = [
   { Icon: Instagram, href: site.instagram, label: 'Instagram' },
   { Icon: Linkedin, href: site.linkedin, label: 'LinkedIn' },
   { Icon: Youtube, href: site.youtube, label: 'YouTube' },
-  { Icon: MessageCircle, href: site.threads, label: 'Threads' },
+  { Icon: AtSign, href: site.threads, label: 'Threads' },
 ];
 
 export default function Footer() {
@@ -35,7 +35,7 @@ export default function Footer() {
               </span>
               <span className="flex flex-col leading-tight">
                 <span className="font-serif text-lg text-cream-50">{site.shortName}</span>
-                <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-300">{site.role.split(' & ')[0]}</span>
+                <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-300">{site.role.split(' | ')[0]}</span>
               </span>
             </Link>
             <p className="max-w-xs text-sm leading-relaxed text-cream-200/70">
@@ -123,7 +123,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-cream-50/10 pt-7 text-center text-xs text-cream-200/50 sm:flex-row sm:text-left">
           <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-          <p className="text-cream-200/40">{site.credentials} · BACP Member No. 123456</p>
+          <p className="text-cream-200/40">2+ years of counselling and psychological support experience</p>
         </div>
       </div>
     </footer>

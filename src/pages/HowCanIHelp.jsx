@@ -45,7 +45,7 @@ export default function HowCanIHelp() {
       <PageHero
         eyebrow="How Can I Help"
         title="Support for the whole of you"
-        intro="Whatever you are moving through, you don't have to name it perfectly before reaching out. These are the areas I work with most often — but every person's experience is their own."
+        intro="I offer individual and couples counselling, career guidance, and support for emotional wellbeing. Services are currently for adults and young adults aged 18–40."
         image={heroImage}
       />
 
@@ -113,33 +113,39 @@ export default function HowCanIHelp() {
         ))}
       </div>
 
-      {/* Other services */}
       <section className="container-well py-20 lg:py-28">
         <SectionHeading
-          eyebrow="Also available"
-          title="Other ways we can work together"
-          intro="Beyond the core areas above, I also offer these additional services."
+          eyebrow="Sessions and availability"
+          title="How we can meet"
+          intro="Both individual and couples counselling are available."
         />
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {[
-            { title: 'Couples Therapy', text: 'A space for two people to understand each other more deeply, break old cycles, and rebuild connection.', icon: '🤝' },
-            { title: 'Online Sessions', text: 'Secure video sessions for those who prefer the comfort of their own space, or live further afield.', icon: '💻' },
-            { title: 'Young Adults (18-25)', text: 'Support tailored to the particular challenges of early adulthood — identity, transition, and finding your footing.', icon: '🌱' },
-          ].map((s, i) => (
-            <Reveal key={s.title} delay={i * 90}>
-              <div className="flex h-full flex-col gap-4 rounded-4xl bg-cream-100 p-8 ring-1 ring-ink-900/[0.04]">
-                <span className="text-3xl">{s.icon}</span>
-                <h3 className="text-h4">{s.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-700">{s.text}</p>
-              </div>
-            </Reveal>
-          ))}
+        <div className="mt-14 grid gap-6 md:grid-cols-2">
+          <Reveal>
+            <div className="h-full rounded-4xl bg-cream-100 p-8 ring-1 ring-ink-900/[0.04]">
+              <h3 className="text-h4">Online counselling</h3>
+              <p className="mt-3 leading-relaxed text-ink-700">Online counselling sessions are available for clients within India.</p>
+            </div>
+          </Reveal>
+          <Reveal delay={80}>
+            <div className="h-full rounded-4xl bg-cream-100 p-8 ring-1 ring-ink-900/[0.04]">
+              <h3 className="text-h4">In-person counselling</h3>
+              <p className="mt-3 leading-relaxed text-ink-700">In-person sessions are available in Ahmedabad, Gujarat. The location is shared once a session is confirmed, if needed.</p>
+            </div>
+          </Reveal>
         </div>
+        <Reveal delay={140} className="mt-8">
+          <div className="rounded-4xl bg-sage-100 p-8 sm:p-10">
+            <h3 className="text-h4">Workshops and psychoeducation</h3>
+            <p className="mt-3 max-w-3xl leading-relaxed text-ink-700">
+              I also conduct workshops and psychoeducation sessions for the general public, psychologists and mental health professionals, working professionals, and organisations.
+            </p>
+          </div>
+        </Reveal>
       </section>
 
       <CTASection
         title="Not sure where you fit?"
-        text="You don't need a label to begin. If something here resonates — or even if it doesn't — reach out and we will find the right way forward together."
+        text="You don’t need to have everything figured out before reaching out. A free 15-minute introductory call is available to understand your requirements and explain the counselling process."
       />
     </>
   );

@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Layout from '@/components/layout/Layout';
 import { blogPosts } from '@/data/content';
 import { site } from '@/data/site';
@@ -8,7 +8,7 @@ import About from '@/pages/About';
 import HowCanIHelp from '@/pages/HowCanIHelp';
 import Blog from '@/pages/Blog';
 import BlogArticle from '@/pages/BlogArticle';
-import Testimonials from '@/pages/Testimonials';
+import MyApproach from '@/pages/MyApproach';
 import Contact from '@/pages/Contact';
 import FAQs from '@/pages/FAQs';
 import PrivacyPolicy from '@/pages/PrivacyPolicy';
@@ -19,28 +19,28 @@ import NotFound from '@/pages/NotFound';
 
 const pageMetadata = {
   '/': {
-    title: `${site.name} | Psychologist & Mental Wellness`,
-    description: 'Explore compassionate support for anxiety, relationships, self-esteem, career, and personal growth with Nikhitha Chaudhary.',
+    title: `${site.name} | Counselling and Career Guidance`,
+    description: 'Explore counselling, emotional wellbeing, and career guidance with Nikitha Choudhary in Ahmedabad and online across India.',
   },
   '/about': {
     title: `About ${site.name} | Psychologist`,
-    description: 'Learn about Nikhitha Chaudhary’s approach to compassionate psychological support and the values that shape her practice.',
+    description: 'Meet Nikitha Choudhary and learn about her collaborative, client-centred approach to counselling.',
   },
   '/how-can-i-help': {
     title: `Therapy and Support Areas | ${site.name}`,
-    description: 'Explore support for anxiety, relationships, self-esteem, career questions, and personal growth.',
+    description: 'Explore individual and couples counselling, emotional wellbeing, family-related concerns, and career guidance.',
   },
   '/blog': {
     title: `Mental Wellness Journal | ${site.name}`,
-    description: 'Read reflections on anxiety, relationships, self-esteem, career, and personal growth from Nikhitha Chaudhary.',
+    description: 'Read reflections on counselling, relationships, self-esteem, career, and emotional wellbeing.',
   },
-  '/testimonials': {
-    title: `Stories of Change | ${site.name}`,
-    description: 'Read reflections shared by people about their experiences of personal growth and psychological support.',
+  '/my-approach': {
+    title: `My Approach to Counselling | ${site.name}`,
+    description: 'Learn what to expect from a collaborative, conversational, reflective, and practical counselling approach.',
   },
   '/contact': {
     title: `Contact ${site.name} | Enquiries and Sessions`,
-    description: 'Get in touch with Nikhitha Chaudhary to ask a question or enquire about a session.',
+    description: 'Contact Nikitha Choudhary to ask a question or enquire about counselling in Ahmedabad or online in India.',
   },
   '/faqs': {
     title: `Frequently Asked Questions | ${site.name}`,
@@ -60,7 +60,7 @@ const pageMetadata = {
   },
   '/cookie-policy': {
     title: `Cookie Policy | ${site.name}`,
-    description: 'Read information about cookies and similar technologies described for this website.',
+    description: 'See what browser storage and analytics this website currently uses and how to manage the notice preference.',
   },
 };
 
@@ -75,7 +75,7 @@ function RouteMetadata() {
       ? { title: `${article.title} | ${site.name}`, description: article.excerpt }
       : pageMetadata[path] ?? {
           title: `Page Not Found | ${site.name}`,
-          description: 'The page you requested could not be found. Return to the Nikhitha Chaudhary website home page.',
+          description: `The page you requested could not be found. Return to the ${site.name} home page.`,
         };
 
     document.title = metadata.title;
@@ -97,7 +97,8 @@ export default function App() {
           <Route path="/how-can-i-help" element={<HowCanIHelp />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogArticle />} />
-          <Route path="/testimonials" element={<Testimonials />} />
+          <Route path="/my-approach" element={<MyApproach />} />
+          <Route path="/testimonials" element={<Navigate to="/my-approach" replace />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/faqs" element={<FAQs />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />

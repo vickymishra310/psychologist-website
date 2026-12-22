@@ -1,93 +1,105 @@
 export const services = [
   {
+    slug: 'individual-counselling',
+    title: 'Individual Counselling',
+    tagline: 'A space shaped around you',
+    description: 'One-to-one counselling offers a private, collaborative space to explore your experiences, understand your needs, and consider what may help.',
+    image: 'https://images.pexels.com/photos/5998474/pexels-photo-5998474.jpeg?auto=compress&cs=tinysrgb&h=900&w=700',
+    accent: 'sage',
+    symptoms: ['Wanting space to talk things through', 'Working through a current concern', 'Understanding patterns or needs', 'Considering personal changes'],
+    approach: 'The process is conversational, interactive, reflective, and practical, and is adapted to your concerns, pace, and needs.',
+  },
+  {
     slug: 'anxiety',
-    title: 'Anxiety',
-    tagline: 'Quieting the noise, finding your ground',
+    title: 'Anxiety & Stress Management',
+    tagline: 'Finding steadier ways through stress',
     description:
-      'When worry becomes a constant companion, it can colour every part of life — sleep, work, relationships, and the simple ability to rest. Together we gently understand what your anxiety is trying to tell you, and build practical ways to feel steady again.',
+      'A supportive space to understand what may be contributing to anxiety and stress, explore your needs, and find practical ways to respond.',
     image:
       'https://images.pexels.com/photos/35632613/pexels-photo-35632613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     accent: 'lavender',
-    symptoms: [
-      'Persistent worry or racing thoughts',
-      'Restlessness and difficulty switching off',
-      'Physical tension, shallow breathing, or panic',
-      'Trouble sleeping or concentrating',
-    ],
+    symptoms: ['Ongoing worry or stress', 'Feeling overwhelmed', 'Difficulty switching off', 'Wanting practical ways to manage everyday pressure'],
     approach:
-      'We combine evidence-based cognitive and somatic techniques to calm the nervous system, understand your triggers, and rebuild a sense of safety in your body and mind.',
+      'We explore your experiences together and consider practical strategies that fit your circumstances and pace.',
   },
   {
     slug: 'relationships',
-    title: 'Relationships',
-    tagline: 'Connection, boundaries, and being known',
+    title: 'Relationship Concerns',
+    tagline: 'Understanding patterns and connection',
     description:
-      'Our relationships shape how safe we feel in the world. Whether you are navigating conflict, distance, repeating patterns, or the ache of loneliness, therapy offers a space to understand your relational story and relate in ways that feel more honest and nourishing.',
+      'Explore communication, boundaries, conflict, or repeating patterns in a thoughtful and non-judgmental counselling space.',
     image:
       'https://images.pexels.com/photos/10143627/pexels-photo-10143627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     accent: 'rose',
-    symptoms: [
-      'Repeating conflicts or distance with a partner',
-      'Difficulty trusting or feeling close',
-      'Patterns of people-pleasing or avoidance',
-      'Navigating a breakup or major life transition',
-    ],
+    symptoms: ['Communication difficulties', 'Conflict or distance', 'Boundaries and trust', 'Changes in important relationships'],
     approach:
-      'Drawing on attachment-informed therapy, we explore the patterns you carry, the needs you have, and the new ways of relating that become possible when you feel understood.',
+      'Counselling offers room to reflect on what is happening and what you would like to understand or change.',
   },
   {
     slug: 'self-esteem',
-    title: 'Self-Esteem',
-    tagline: 'A kinder, more rooted sense of self',
+    title: 'Self-Esteem & Self-Worth',
+    tagline: 'Building a kinder relationship with yourself',
     description:
-      'The way we speak to ourselves quietly shapes everything — the risks we take, the relationships we allow, and the life we believe we deserve. Therapy helps loosen the old, harsh inner voice and grow a steadier, more compassionate relationship with yourself.',
+      'Make space to understand self-doubt, notice how you speak to yourself, and develop a more supportive view of your own needs and strengths.',
     image:
       'https://images.pexels.com/photos/8433596/pexels-photo-8433596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     accent: 'peach',
-    symptoms: [
-      'Harsh inner critic and self-doubt',
-      'Feeling never quite "enough"',
-      'Difficulty accepting praise or rest',
-      'Comparing yourself and shrinking your needs',
-    ],
+    symptoms: ['Self-doubt or harsh self-talk', 'Difficulty recognising your strengths', 'Feeling unsure about your needs', 'Wanting a more balanced sense of self'],
     approach:
-      'Through self-compassion work and parts-informed therapy, we meet the protective parts of you with curiosity, and slowly build a more grounded, trusting relationship with yourself.',
+      'We reflect on your experiences and work at a pace that feels manageable to you.',
   },
   {
-    slug: 'career',
-    title: 'Career',
-    tagline: 'Meaning, direction, and the courage to choose',
-    description:
-      'Work is where we spend so much of our lives — and yet it is rarely simple. Whether you are questioning your path, facing burnout, or standing at a crossroads, therapy can help you hear your own values clearly and make choices you can stand behind.',
-    image:
-      'https://images.pexels.com/photos/3855609/pexels-photo-3855609.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    accent: 'sky',
-    symptoms: [
-      'Feeling stuck, unfulfilled, or burned out',
-      'Fear of change or "starting over"',
-      'Difficulty deciding what you actually want',
-      'Work stress bleeding into the rest of life',
-    ],
-    approach:
-      'We blend values clarification, narrative exploration, and practical decision-making frameworks to help you move toward work that feels aligned and sustainable.',
+    slug: 'emotional-regulation',
+    title: 'Emotional Regulation',
+    tagline: 'Making sense of difficult feelings',
+    description: 'Counselling can help you notice and understand emotions, and explore ways to respond to them with greater awareness.',
+    image: 'https://images.pexels.com/photos/9031648/pexels-photo-9031648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    accent: 'lavender',
+    symptoms: ['Feeling overwhelmed by emotions', 'Difficulty naming what you feel', 'Wanting to pause before reacting', 'Looking for steadier ways to cope'],
+    approach: 'Together, we explore what you are experiencing and consider practical ways to support emotional wellbeing.',
   },
   {
     slug: 'personal-growth',
-    title: 'Personal Growth',
-    tagline: 'Becoming more fully yourself',
-    description:
-      'Growth is not about fixing what is broken — it is about becoming more fully who you are. For those who feel ready to look deeper, therapy offers a thoughtful space to understand your patterns, expand your self-awareness, and live with greater intention.',
-    image:
-      'https://images.pexels.com/photos/6963537/pexels-photo-6963537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    title: 'Personal Growth & Emotional Wellbeing',
+    tagline: 'Understanding yourself more clearly',
+    description: 'A reflective space to understand your patterns, make more informed decisions, and build emotional wellbeing.',
+    image: 'https://images.pexels.com/photos/6963537/pexels-photo-6963537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
     accent: 'sage',
-    symptoms: [
-      'A sense of wanting "more" without knowing what',
-      'Feeling disconnected from your own life',
-      'Old patterns you are ready to understand',
-      'A desire for deeper self-knowledge',
-    ],
+    symptoms: ['Wanting to understand yourself better', 'Considering a change or decision', 'Noticing patterns you would like to explore', 'Making space for personal wellbeing'],
+    approach: 'The process is collaborative and shaped around your concerns, pace, and needs.',
+  },
+  {
+    slug: 'couples-counselling',
+    title: 'Couples Counselling',
+    tagline: 'A shared space to talk and reflect',
+    description: 'Couples counselling offers both partners space to share their perspectives, understand patterns, and consider how they want to move forward.',
+    image: 'https://images.pexels.com/photos/10143627/pexels-photo-10143627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    accent: 'rose',
+    symptoms: ['Communication concerns', 'Recurring disagreements', 'Changes in connection', 'Wanting to understand each other better'],
+    approach: 'Sessions are conversational and reflective, with space for both partners to be heard.',
+  },
+  {
+    slug: 'family-concerns',
+    title: 'Family-Related Concerns',
+    tagline: 'Making room for family experiences',
+    description: 'Explore family relationships, expectations, and experiences in a supportive space focused on your concerns.',
+    image: 'https://images.pexels.com/photos/7176302/pexels-photo-7176302.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    accent: 'peach',
+    symptoms: ['Family communication difficulties', 'Expectations or boundaries', 'Changes in family relationships', 'Wanting to understand your responses'],
+    approach: 'We explore your perspective and identify what feels useful for you to work through.',
+  },
+  {
+    slug: 'career',
+    title: 'Career Counselling & Guidance',
+    tagline: 'Exploring choices and direction',
+    description:
+      'Career counselling supports career exploration, decision-making, and guidance. It does not include job placement or recruitment.',
+    image:
+      'https://images.pexels.com/photos/3855609/pexels-photo-3855609.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+    accent: 'sky',
+    symptoms: ['Exploring career options', 'Making a career decision', 'Considering a change in direction', 'Wanting guidance with next steps'],
     approach:
-      'We work reflectively and experientially, using depth-oriented conversation to help you integrate your story, clarify your values, and grow into a more conscious version of yourself.',
+      'We discuss your interests, priorities, and questions to help you explore possible directions and make informed decisions.',
   },
 ];
 
@@ -102,7 +114,7 @@ export const blogPosts = [
     readTime: '6 min read',
     image:
       'https://images.pexels.com/photos/35632613/pexels-photo-35632613.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     featured: true,
     body: [
       'Anxiety is one of the most common reasons people first reach out for support — and one of the most misunderstood experiences we carry. It arrives as a racing heart, a tight chest, a mind that will not switch off at 2am. It feels, in the moment, like an enemy.',
@@ -122,7 +134,7 @@ export const blogPosts = [
     readTime: '5 min read',
     image:
       'https://images.pexels.com/photos/10143627/pexels-photo-10143627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     featured: true,
     body: [
       'When couples describe what goes wrong, they often point to communication. But the difficulty rarely begins with the words. It begins with the longing underneath them — the longing to be understood, to matter, to be met.',
@@ -142,7 +154,7 @@ export const blogPosts = [
     readTime: '4 min read',
     image:
       'https://images.pexels.com/photos/8433596/pexels-photo-8433596.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     body: [
       'There is a quiet belief many of us carry: that if we are not hard on ourselves, we will not achieve anything. That self-criticism is the engine of growth, and self-compassion is its soft, indulgent opposite.',
       'The research tells a different story. Studies by Dr. Kristin Neff and others have shown, consistently, that self-compassion is associated with greater resilience, not less. People who treat themselves kindly after failure are more likely to try again, not less likely. They recover faster. They take more healthy risks.',
@@ -161,7 +173,7 @@ export const blogPosts = [
     readTime: '6 min read',
     image:
       'https://images.pexels.com/photos/3855609/pexels-photo-3855609.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     body: [
       'There is a particular kind of tiredness that comes from doing work that no longer fits. It is not just physical. It is the weariness of living out of alignment — of spending your days in a way that quietly contradicts what you actually care about.',
       'Often, the first sign is not dramatic. It is a flatness. A going-through-the-motions. A Sunday evening dread that you have learned to push through. Then, slowly, the question surfaces: Is this it?',
@@ -180,7 +192,7 @@ export const blogPosts = [
     readTime: '4 min read',
     image:
       'https://images.pexels.com/photos/9031648/pexels-photo-9031648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     body: [
       'When you are stressed, your nervous system is not interested in a well-reasoned argument. It is running an ancient survival program, and it speaks in body, not logic.',
       'The good news is that you can speak back. Here are five gentle, evidence-informed practices you can try today.',
@@ -201,7 +213,7 @@ export const blogPosts = [
     readTime: '7 min read',
     image:
       'https://images.pexels.com/photos/6102125/pexels-photo-6102125.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    author: 'Nikhitha Chaudhary',
+    author: 'Nikitha Choudhary',
     body: [
       'Have you ever noticed that you seem to have the same relationship struggles, no matter who you are with? That you pull away when things get close, or hold on tighter when someone needs space? Attachment theory offers a gentle, clarifying map for understanding why.',
       'Attachment describes the early blueprint we formed for how close relationships work — based on how consistently and warmly our needs were met when we were small. It is not a verdict or a label. It is a starting point for understanding your patterns.',
@@ -213,86 +225,53 @@ export const blogPosts = [
   },
 ];
 
-export const testimonials = [
-  {
-    quote:
-      'I came to Nikhitha feeling like my anxiety was running my life. Six months later, I still feel it sometimes, but it no longer decides things for me. I finally feel like myself again.',
-    name: 'M.',
-    context: 'Anxiety support, 8 months',
-    category: 'Anxiety',
-  },
-  {
-    quote:
-      'My partner and I were one argument away from ending things. Nikhitha helped us actually hear each other for the first time in years. We are not perfect, but we are us again.',
-    name: 'J. & R.',
-    context: 'Couples therapy, 5 months',
-    category: 'Relationships',
-  },
-  {
-    quote:
-      'I had spent my whole life being hard on myself. Nikhitha helped me understand where that voice came from, and slowly, gently, I learned to speak to myself differently. It changed everything.',
-    name: 'S.',
-    context: 'Self-esteem, 10 months',
-    category: 'Self-Esteem',
-  },
-  {
-    quote:
-      'I was completely burned out and questioning everything about my career. Nikhitha helped me hear what I actually wanted, underneath the fear. I changed roles last month. I have not felt this me in years.',
-    name: 'A.',
-    context: 'Career guidance, 4 months',
-    category: 'Career',
-  },
-  {
-    quote:
-      'Therapy with Nikhitha felt like finally being understood without having to explain myself. She has a way of seeing you that makes you start seeing yourself more clearly.',
-    name: 'K.',
-    context: 'Personal growth, 1 year',
-    category: 'Personal Growth',
-  },
-  {
-    quote:
-      'I was nervous about starting therapy. Nikhitha made it feel safe from the very first session. There was never any pressure — just a steady, warm presence that helped me go at my own pace.',
-    name: 'L.',
-    context: 'Anxiety & relationships, 6 months',
-    category: 'Anxiety',
-  },
-];
-
 export const faqs = [
   {
     question: 'What happens in the first session?',
     answer:
-      'The first session is a gentle conversation. There is no pressure to share anything before you are ready. We talk about what brings you to therapy, what you are hoping for, and how we might work together. Many people feel nervous beforehand and relieved afterwards — that is completely normal.',
+      'The first session is a gentle conversation. There is no pressure to share anything before you are ready. We talk about what brings you to counselling, what you are hoping for, and how we might work together.',
   },
   {
-    question: 'How long is each session and how often do we meet?',
+    question: 'How long are sessions?',
     answer:
-      'Sessions are 50 minutes, usually weekly. Consistency helps the work deepen, but we will find a rhythm that suits your life and needs. Some people come for a few months, others for longer — there is no right timeline.',
+      'Individual counselling sessions are 50 minutes. Couples counselling sessions are 90 minutes.',
   },
   {
     question: 'Are sessions in person or online?',
     answer:
-      'Both are available. In-person sessions take place in a calm, private consulting room. Online sessions are held over a secure video platform. Many people choose a mix of both. You are welcome to begin either way.',
+      'Online counselling is available for clients in India. In-person counselling is available in Ahmedabad, Gujarat. The offline session location is shared after a session is confirmed, if needed.',
   },
   {
     question: 'Is what I share completely confidential?',
     answer:
-      'Yes. Everything you share is held in strict confidence. The only exceptions are rare legal and ethical obligations around risk of serious harm, which I would always discuss with you first. Confidentiality is the foundation of feeling safe in therapy.',
+      'Confidentiality and its limits will be discussed with you before counselling begins. You can ask questions about how information is handled at any point.',
   },
   {
-    question: 'How much does each session cost?',
+    question: 'How much do sessions cost?',
     answer:
-      'Individual sessions are £120 and couples sessions are £150. I offer a limited number of reduced-fee slots — please mention this when you reach out if it would be helpful.',
+      'Individual counselling is ₹1,000 for a 50-minute session. Couples counselling is ₹2,000 for a 90-minute session. Career counselling is ₹1,000 per session. Eligible students may receive a 20% concession, subject to verification. Package details will be shared once confirmed.',
   },
   {
     question: 'Do you offer a free initial call?',
     answer:
-      'Yes. I offer a free 15-minute phone consultation so we can briefly talk about what you are looking for and you can ask any questions before deciding whether to book a first session. There is no obligation.',
+      'Yes. A free 15-minute introductory call is available before booking. It is to understand your requirements and explain the counselling process; it is not a therapy session.',
   },
   {
     question: 'What if I need to cancel or reschedule?',
     answer:
-      'Sessions can be rescheduled with at least 48 hours notice. Cancellations within 48 hours are charged at the full session fee, as this protects time that cannot easily be offered to someone else.',
+      'At least 24 hours’ notice is required to cancel or reschedule. A cancellation with less notice or a missed session may be non-refundable. If the practitioner cancels, you can choose to reschedule or receive a full refund.',
+  },
+  {
+    question: 'Who is counselling for?',
+    answer: 'Services are currently intended for adults and young adults aged 18–40. Counselling is offered online to clients in India and in person in Ahmedabad, Gujarat. Services are not currently offered to minors, people outside this age range, or international clients.',
+  },
+  {
+    question: 'Do you offer career counselling or job placement?',
+    answer: 'Career counselling supports career exploration, decision-making, and guidance. Job placement and recruitment services are not offered.',
+  },
+  {
+    question: 'How do I pay?',
+    answer: 'Full payment is required in advance to confirm an appointment. Online payment methods will be shared when booking details are confirmed.',
   },
   {
     question: 'I am not sure therapy is for me. Can I still reach out?',

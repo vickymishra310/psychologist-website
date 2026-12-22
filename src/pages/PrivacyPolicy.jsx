@@ -6,114 +6,55 @@ export default function PrivacyPolicy() {
     <LegalPage
       title="Privacy Policy"
       eyebrow="Legal"
-      updated="9 August 2026"
-      intro="Your privacy and the confidentiality of what you share are foundational to therapy. This policy explains what information I hold, why, and how it is protected."
+      updated="22 December 2026"
+      intro="This policy explains what information the website for Nikitha Choudhary’s practice collects when you make an enquiry, how it is used, and which services handle it. The enquiry form is not a counselling session or a place to share sensitive personal information."
       sections={[
         {
-          heading: 'Overview',
-          body: (
-            <p>
-              This Privacy Policy describes how {site.name} collects, uses, and protects personal
-              information in connection with psychological services provided through this website and in
-              practice. By using this website or contacting me, you consent to the practices described here.
-            </p>
-          ),
-        },
-        {
-          heading: 'Information I collect',
+          heading: 'Information collected through the enquiry form',
           body: (
             <>
-              <p>I may collect the following types of information:</p>
-              <ul>
-                <li><strong>Contact details</strong> — such as your name, email address, and phone number, when you submit a form or get in touch.</li>
-                <li><strong>Enquiry details</strong> — the service area you select and any notes you choose to include in your message.</li>
-                <li><strong>Session records</strong> — for active clients, clinical notes are kept securely and separately, in line with professional and legal requirements.</li>
-                <li><strong>Website usage data</strong> — anonymised analytics such as pages visited, used to improve the website. See the Cookie Policy for details.</li>
-              </ul>
+              <p>The form collects your name, email address, selected service, and consent to be contacted. Phone or WhatsApp number and the short enquiry message are optional.</p>
+              <p>Please do not include detailed personal, medical, or other sensitive information in the enquiry message. Enquiry records are used to respond to your enquiry and are not a substitute for confidential counselling records.</p>
             </>
           ),
         },
         {
-          heading: 'How I use your information',
+          heading: 'How the information is used',
+          body: (
+            <p>The information is used to understand the service you are asking about and respond to your enquiry. It is not used for marketing or as a counselling record.</p>
+          ),
+        },
+        {
+          heading: 'Storage and access',
           body: (
             <>
-              <p>Your information is used solely to:</p>
-              <ul>
-                <li>Respond to your enquiry and arrange sessions</li>
-                <li>Provide safe, effective psychological care</li>
-                <li>Fulfil professional, legal, and ethical obligations</li>
-                <li>Improve the website and its content</li>
-              </ul>
-              <p>I will never sell your data, and I will never use it for marketing without your explicit consent.</p>
+              <p>When you submit the form, the enquiry is sent to Supabase, the database service used by the website. The database is configured to accept submissions from the website without allowing public visitors to read enquiry records.</p>
+              <p>The practitioner and people with authorised access to the Supabase project may access the records to manage enquiries. Account access should be limited to people who need it for this purpose.</p>
             </>
           ),
         },
         {
-          heading: 'Confidentiality in therapy',
+          heading: 'WhatsApp handoff',
           body: (
-            <>
-              <p>
-                Everything you share in therapy is held in strict confidence. The only exceptions are
-                rare legal and ethical obligations relating to risk of serious harm to yourself or
-                others, or where compelled by a court of law. In such circumstances, I would always aim
-                to discuss this with you first.
-              </p>
-              <p>Clinical notes are stored securely and separately from contact records, in accordance with BACP and HCPC guidelines.</p>
-            </>
+            <p>After the website saves your enquiry, it opens WhatsApp with a prefilled message containing the details you entered. WhatsApp may receive those details as part of preparing the message. The practice receives the message through WhatsApp only if you review it and press Send. WhatsApp handles information under its own privacy practices.</p>
           ),
         },
         {
-          heading: 'Data sharing',
+          heading: 'Retention and deletion',
           body: (
-            <p>
-              Contact form submissions are stored in Supabase, the database service used by this
-              website, so I can review and respond to enquiries. When you continue from the form to
-              WhatsApp, the prefilled message details are sent to WhatsApp to prepare the draft; they
-              are delivered to the practice only if you press Send in WhatsApp. WhatsApp handles that
-              information under its own privacy practices. I do not send the WhatsApp message on your
-              behalf. I do not share your personal information with other third parties except where
-              necessary to provide care (for example, with your GP and only with your consent) or where
-              required by law.
-            </p>
+            <p>Contact enquiries are intended to be kept for up to 90 days and then deleted by a scheduled database cleanup. They are used only to respond to enquiries. This retention period does not describe any separate counselling records.</p>
           ),
         },
         {
-          heading: 'Data retention',
+          heading: 'Analytics and browser storage',
           body: (
-            <p>
-              Contact enquiries are stored in the website database for up to 90 days after submission
-              and then removed by a scheduled database cleanup. If you send the prefilled message using
-              WhatsApp, WhatsApp may retain or process its copy under its own policies; I do not control
-              WhatsApp's retention. Clinical records for active and former clients are retained in
-              accordance with professional body requirements — typically for a defined period after
-              our final session — and then securely destroyed.
-            </p>
+            <p>The current website source code does not include an analytics script or set cookies. It stores a local browser preference when you dismiss the cookie notice. See the <a href="/cookie-policy" className="link-quiet">Cookie Policy</a> for details.</p>
           ),
         },
         {
-          heading: 'Your rights',
+          heading: 'Privacy requests and contact',
           body: (
-            <>
-              <p>Under the UK GDPR and Data Protection Act 2018, you have the right to:</p>
-              <ul>
-                <li>Access the personal data I hold about you</li>
-                <li>Request correction of inaccurate data</li>
-                <li>Request deletion of data (subject to professional retention obligations)</li>
-                <li>Withdraw consent at any time where processing is based on consent</li>
-                <li>Lodge a complaint with the Information Commissioner's Office (ICO)</li>
-              </ul>
-            </>
-          ),
-        },
-        {
-          heading: 'Security',
-          body: (
-            <p>
-              Appropriate technical and organisational measures are in place to protect your data,
-              including secure storage, encryption where applicable, and restricted access. No method of
-              transmission or storage is completely secure, but I take every reasonable step to
-              safeguard your information.
-            </p>
+            <p>If you want to ask about an enquiry record or request that it be corrected or deleted, contact the practice at <a href={`mailto:${site.email}`} className="link-quiet">{site.email}</a>.</p>
           ),
         },
       ]}

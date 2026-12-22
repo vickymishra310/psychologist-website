@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, Clock, MessageCircle, Instagram, Linkedin, Send, CheckCircle2 } from 'lucide-react';
+import { Mail, Phone, MapPin, Clock, MessageCircle, Instagram, Linkedin, Youtube, AtSign, Send, CheckCircle2 } from 'lucide-react';
 import PageHero from '@/components/sections/PageHero';
 import Reveal from '@/components/ui/Reveal';
 import { site } from '@/data/site';
@@ -18,6 +18,8 @@ const socials = [
   { Icon: MessageCircle, label: 'WhatsApp', href: `https://wa.me/${site.whatsapp}` },
   { Icon: Instagram, label: 'Instagram', href: site.instagram },
   { Icon: Linkedin, label: 'LinkedIn', href: site.linkedin },
+  { Icon: Youtube, label: 'YouTube', href: site.youtube },
+  { Icon: AtSign, label: 'Threads', href: site.threads },
 ];
 
 const callingCodes = [
@@ -47,8 +49,10 @@ const callingCodes = [
   { country: 'China', code: '+86' },
   { country: 'Brazil', code: '+55' },
 ];
-const whatsappNumber = '916385617317';
-
+const enquiryServices = [
+  ...services,
+  { slug: 'workshops', title: 'Workshops and psychoeducation' },
+];
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -79,7 +83,7 @@ export default function Contact() {
         email: form.email.trim(),
         phone: fullPhone,
         service_area: form.serviceArea,
-        message: form.notes.trim(),
+        message: form.notes.trim() || null,
         consent: form.consent,
       });
       insertError = databaseError;
@@ -99,13 +103,11 @@ export default function Contact() {
       `Name: ${form.name}`,
       `Email: ${form.email}`,
       `Phone: ${fullPhone || 'Not provided'}`,
-      `Service area: ${form.serviceArea}`,
-      '',
-      'Notes:',
-      form.notes,
+      `Service of interest: ${form.serviceArea}`,
+      ...(form.notes.trim() ? ['', 'Enquiry message:', form.notes.trim()] : []),
     ].join('\n');
 
-    window.location.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(body)}`;
+    window.location.href = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(body)}`;
     setSubmitted(true);
     setSubmitting(false);
   };
@@ -150,6 +152,9 @@ export default function Contact() {
                 </Reveal>
               ))}
             </div>
+            <p className="-mt-3 text-sm leading-relaxed text-ink-700/70">
+              In-person session location details in Ahmedabad are shared after a session is confirmed, if needed.
+            </p>
 
             <Reveal delay={200}>
               <div className="rounded-4xl bg-sage-100 p-6">
@@ -182,7 +187,7 @@ export default function Contact() {
                   </span>
                   <h3 className="text-h3">Your WhatsApp message is ready</h3>
                   <p className="max-w-md text-ink-700">
-                    WhatsApp should open with your message addressed to +91 6385617317. Review it and press Send in WhatsApp to complete your enquiry.
+                    WhatsApp should open with your message addressed to {site.phone}. Review it and press Send in WhatsApp to complete your enquiry.
                   </p>
                   {error && (
                     <p role="alert" className="max-w-md rounded-2xl bg-rose-100 px-4 py-3 text-left text-sm text-rose-700">
@@ -257,7 +262,7 @@ export default function Contact() {
                     </div>
                   </Field>
 
-                  <Field id="contact-service-area" label="Service area" required>
+                  <Field id="contact-service-area" label="Service of interest" required>
                     <select
                       id="contact-service-area"
                       required
@@ -265,32 +270,34 @@ export default function Contact() {
                       onChange={(e) => setForm({ ...form, serviceArea: e.target.value })}
                       className="input-field"
                     >
-                      <option value="" disabled>Select a service area</option>
-                      {services.map(({ slug, title }) => (
+                      <option value="" disabled>Select a service</option>
+                      {enquiryServices.map(({ slug, title }) => (
                         <option key={slug} value={title}>{title}</option>
                       ))}
                     </select>
                   </Field>
 
-                  <Field id="contact-notes" label="Notes" required>
+                  <Field id="contact-notes" label="Enquiry message (optional)">
                     <textarea
                       id="contact-notes"
-                      required
                       maxLength={5000}
                       rows={5}
                       value={form.notes}
                       onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                      placeholder="Share as much or as little as you feel comfortable with..."
+                      placeholder="You can leave this blank or add a brief message..."
                       className="input-field resize-none"
                     />
                   </Field>
+                  <p className="-mt-4 text-xs leading-relaxed text-ink-700/70">
+                    Please don’t include detailed personal, medical, or other sensitive information in this enquiry form.
+                  </p>
 
                   <fieldset className="flex flex-col gap-3 text-sm text-ink-700">
                     <legend className="mb-1 font-medium text-ink-800">
                       Please confirm your understanding <span className="text-rose-400">*</span>
                     </legend>
                     <p>
-                      This form is for enquiries only; therapy is not provided through it. I agree to be contacted about my enquiry via WhatsApp.
+                      This form is for enquiries only; counselling is not provided through it. I agree to be contacted about my enquiry via WhatsApp.
                     </p>
                     {[['yes', true, 'I understand and consent'], ['no', false, 'I do not consent']].map(([value, consent, label]) => (
                       <label key={value} className="inline-flex items-center gap-3">

@@ -60,7 +60,7 @@ export default function Navbar() {
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-serif text-lg font-medium text-ink-900">{site.shortName}</span>
-            <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-600">{site.role.split(' & ')[0]}</span>
+            <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-600">{site.role.split(' | ')[0]}</span>
           </span>
         </Link>
 

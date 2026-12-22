@@ -5,9 +5,8 @@ import Button from '@/components/ui/Button';
 import SectionHeading from '@/components/ui/SectionHeading';
 import ServiceCard from '@/components/cards/ServiceCard';
 import BlogCard from '@/components/cards/BlogCard';
-import TestimonialCard from '@/components/cards/TestimonialCard';
 import CTASection from '@/components/sections/CTASection';
-import { services, blogPosts, testimonials } from '@/data/content';
+import { services, blogPosts } from '@/data/content';
 import { site } from '@/data/site';
 
 const heroImage =
@@ -19,12 +18,11 @@ const trustPoints = [
   { Icon: ShieldCheck, title: 'Confidential & safe', text: 'A private, judgment-free space held with care.' },
   { Icon: HeartHandshake, title: 'Human, not clinical', text: 'Therapy that feels warm, personal, and real.' },
   { Icon: Leaf, title: 'Gentle & paced', text: 'We move at your speed — never pushed, never rushed.' },
-  { Icon: Sparkles, title: 'Evidence-based', text: 'Approaches grounded in research and experience.' },
+  { Icon: Sparkles, title: 'Client-centred', text: 'A collaborative process shaped around your needs and pace.' },
 ];
 
 export default function Home() {
   const recentPosts = blogPosts.slice(0, 3);
-  const homeTestimonials = testimonials.slice(0, 3);
 
   return (
     <>
@@ -43,14 +41,14 @@ export default function Home() {
                 </span>
               </Reveal>
               <Reveal delay={80}>
-                <h1 className="max-w-m text-display text-balance">
-                  Therapy that{' '}
+                <h1 className="max-w-2xl text-display text-balance">
+                  Counselling that{' '}
                   <span className="italic text-sage-600">meets</span> you where you are.
                 </h1>
               </Reveal>
               <Reveal delay={160}>
                 <p className="max-w-lg text-pretty text-m leading-relaxed text-ink-700 sm:text-xl ">
-                  Warm, thoughtful support for anxiety, relationships, self-esteem, and life's crossroads with space to feel understood and move at your own pace.
+                  Counselling and career guidance for adults and young adults in Ahmedabad and online across India.
                 </p>
               </Reveal>
               <Reveal delay={240}>
@@ -75,22 +73,6 @@ export default function Home() {
                 </div>
               </Reveal>
 
-              {/* <Reveal delay={380}>
-                <div className="mt-3 grid max-w-xl grid-cols-3 divide-x divide-ink-900/10 rounded-3xl bg-cream-50/80 px-4 py-5 shadow-soft ring-1 ring-ink-900/[0.05] backdrop-blur-sm sm:px-6">
-                  <div className="pr-3 sm:pr-5">
-                    <strong className="block font-serif text-2xl text-ink-900 sm:text-3xl">4</strong>
-                    <span className="mt-1 block text-[10px] uppercase tracking-wider text-ink-700/60 sm:text-xs">Years of care</span>
-                  </div>
-                  <div className="px-3 sm:px-5">
-                    <strong className="block font-serif text-2xl text-ink-900 sm:text-3xl">65</strong>
-                    <span className="mt-1 block text-[10px] uppercase tracking-wider text-ink-700/60 sm:text-xs">People supported</span>
-                  </div>
-                  <div className="pl-3 sm:pl-5">
-                    <strong className="block font-serif text-2xl text-ink-900 sm:text-3xl">1:1</strong>
-                    <span className="mt-1 block text-[10px] uppercase tracking-wider text-ink-700/60 sm:text-xs">Personal approach</span>
-                  </div>
-                </div>
-              </Reveal> */}
             </div>
 
             <Reveal delay={180} className="relative self-center lg:-translate-y-2">
@@ -140,11 +122,11 @@ export default function Home() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
             <Reveal className="relative order-2 lg:order-1">
               <div className="overflow-hidden rounded-5xl shadow-soft-lg">
-                <img src={aboutImage} alt={site.shortName} className="aspect-[4/5] w-full object-cover" />
+                <img src={aboutImage} alt="Stock photograph for the counselling and wellbeing practice" className="aspect-[4/5] w-full object-cover" />
               </div>
               <div className="absolute -right-4 -top-4 hidden rounded-3xl bg-lavender-100 px-5 py-4 text-center shadow-soft sm:block">
-                <span className="font-serif text-3xl text-lavender-600">4</span>
-                <span className="block text-xs uppercase tracking-wider text-ink-700/60">years of practice</span>
+                <span className="font-serif text-3xl text-lavender-600">2+</span>
+                <span className="block text-xs uppercase tracking-wider text-ink-700/60">years of experience</span>
               </div>
             </Reveal>
             <div className="order-1 flex flex-col gap-6 lg:order-2">
@@ -152,14 +134,15 @@ export default function Home() {
                 align="left"
                 eyebrow="About"
                 title="A calm space to be fully yourself"
-                intro="I believe therapy should feel human first. My approach blends evidence-based practice with warmth, curiosity, and respect for your pace — so that understanding yourself feels less like a clinical exercise and more like coming home."
+                intro="Counselling is a collaborative process. I help you explore your experiences, understand your needs, and discover what works for you."
               />
               <Reveal delay={120}>
                 <ul className="flex flex-col gap-3">
                   {[
-                    'Doctorate in Clinical Psychology (DClinPsy)',
-                    'BACP accredited & HCPC registered',
-                    'Integrative approach: CBT, ACT, attachment & compassion-focused',
+                    'MSc Counselling & Family Therapy',
+                    'MA Clinical Psychology',
+                    'Certified CBT & REBT Practitioner',
+                    'Certified Career Counsellor',
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-ink-700">
                       <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage-400" />
@@ -170,7 +153,7 @@ export default function Home() {
               </Reveal>
               <Reveal delay={200}>
                 <Button to="/about" variant="outline">
-                  Meet Nikhitha Chaudhary
+                  Meet {site.name}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Reveal>
@@ -199,46 +182,21 @@ export default function Home() {
         </Reveal>
       </section>
 
-      {/* Approach / philosophy quote */}
-      <section className="relative overflow-hidden bg-sage-500 py-24 lg:py-32">
-        <div className="pointer-events-none absolute -right-20 top-0 h-80 w-80 rounded-full bg-cream-50/10 blur-3xl" />
-        <div className="pointer-events-none absolute -left-10 bottom-0 h-72 w-72 rounded-full bg-lavender-300/20 blur-3xl" />
-        <div className="container-narrow relative text-center">
-          <Reveal>
-            <span className="eyebrow text-cream-50/70">My philosophy</span>
+      {/* My approach */}
+      <section className="bg-sage-100 py-20 lg:py-28">
+        <div className="container-narrow text-center">
+          <Reveal><span className="eyebrow">My approach to counselling</span></Reveal>
+          <Reveal delay={80}>
+            <h2 className="mt-4 text-h2 text-balance">A collaborative space to understand yourself</h2>
           </Reveal>
-          <Reveal delay={100}>
-            <blockquote className="mt-6 font-serif text-h3 leading-snug text-cream-50 text-balance sm:text-h2">
-              "Healing doesn't happen by fixing what's broken. It happens by being met — gently,
-              honestly, and without judgment — until you remember you were never broken at all."
-            </blockquote>
+          <Reveal delay={160}>
+            <p className="mx-auto mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-ink-700">
+              Rather than telling you what to do, I help you explore your experiences, understand your needs, recognise patterns, and discover what works for you. The process is conversational, interactive, reflective, and practical.
+            </p>
           </Reveal>
-          <Reveal delay={200}>
-            <p className="mt-8 text-sm uppercase tracking-[0.2em] text-cream-50/70">{site.shortName}</p>
+          <Reveal delay={220} className="mt-8">
+            <Button to="/my-approach" variant="outline">Read about my approach <ArrowRight className="h-4 w-4" /></Button>
           </Reveal>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="relative overflow-hidden bg-sage-500 py-20 lg:py-28">
-        <div aria-hidden="true" className="pointer-events-none absolute -right-24 top-8 h-72 w-72 rounded-full bg-cream-50/10 blur-3xl" />
-        <div className="container-well relative">
-          <div className="mx-auto flex max-w-2xl flex-col items-center gap-4 text-center">
-            <span className="eyebrow text-cream-50/75">Testimonials</span>
-            <h2 className="text-h2 text-balance text-cream-50">Words from those who've been here</h2>
-            <p className="max-w-xl text-pretty text-lg leading-relaxed text-cream-50/85">Real reflections from people who took the first step. Names are kept private to protect confidentiality.</p>
-          </div>
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
-          {homeTestimonials.map((t, i) => (
-            <TestimonialCard key={i} testimonial={t} delay={i * 80} />
-          ))}
-        </div>
-        <Reveal className="mt-10 text-center">
-          <Button to="/testimonials" variant="ghost">
-            Read more stories
-            <ArrowRight className="h-4 w-4" />
-          </Button>
-        </Reveal>
         </div>
       </section>
 
