@@ -27,13 +27,8 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           {/* Brand */}
           <div className="flex flex-col gap-5">
-            <Link to="/" className="flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-sage-400 text-cream-50">
-                <svg viewBox="0 0 32 32" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round">
-                  <path d="M16 7c-3.5 0-6 2.8-6 6.2 0 3.8 3 7.2 6 9.8 3-2.6 6-6 6-9.8C22 9.8 19.5 7 16 7z" />
-                  <circle cx="16" cy="13.2" r="1.7" fill="currentColor" stroke="none" />
-                </svg>
-              </span>
+            <Link to="/" className="flex items-center gap-3" aria-label={`${site.name} — home`}>
+              <img src="/brand-emblem.png" alt="" className="h-11 w-11 rounded-2xl object-cover" />
               <span className="flex flex-col leading-tight">
                 <span className="font-serif text-lg text-cream-50">{site.shortName}</span>
                 <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-300">{site.role.split(' | ')[0]}</span>
