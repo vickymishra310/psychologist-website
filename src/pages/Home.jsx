@@ -48,7 +48,7 @@ export default function Home() {
               </Reveal>
               <Reveal delay={160}>
                 <p className="max-w-lg text-pretty text-m leading-relaxed text-ink-700 sm:text-xl ">
-                  Counselling and career guidance for adults and young adults in Ahmedabad and online across India.
+                  Counselling and career guidance for adults and young adults in Ahmedabad, across India, and online internationally.
                 </p>
               </Reveal>
               <Reveal delay={240}>

@@ -21,7 +21,7 @@ import NotFound from '@/pages/NotFound';
 const pageMetadata = {
   '/': {
     title: `${site.name} | Counselling and Career Guidance`,
-    description: 'Explore counselling, emotional wellbeing, and career guidance with Nikitha Choudhary in Ahmedabad and online across India.',
+    description: 'Explore counselling, emotional wellbeing, and career guidance with Nikitha Choudhary in Ahmedabad, across India, and online internationally.',
   },
   '/about': {
     title: `About ${site.name} | Psychologist`,
@@ -41,7 +41,7 @@ const pageMetadata = {
   },
   '/contact': {
     title: `Contact ${site.name} | Enquiries and Sessions`,
-    description: 'Contact Nikitha Choudhary to ask a question or enquire about counselling in Ahmedabad or online in India.',
+    description: 'Contact Nikitha Choudhary to ask a question or enquire about counselling in Ahmedabad, across India, or online internationally.',
   },
   '/faqs': {
     title: `Frequently Asked Questions | ${site.name}`,

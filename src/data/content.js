@@ -239,7 +239,7 @@ export const faqs = [
   {
     question: 'Are sessions in person or online?',
     answer:
-      'Online counselling is available for clients in India. In-person counselling is available in Ahmedabad, Gujarat. The offline session location is shared after a session is confirmed, if needed.',
+      'Online counselling enquiries are welcome from across India and internationally. Please enquire to confirm availability and suitability for your location. In-person counselling is available in Ahmedabad, Gujarat. The offline session location is shared after a session is confirmed, if needed.',
   },
   {
     question: 'Is what I share completely confidential?',
@@ -263,7 +263,7 @@ export const faqs = [
   },
   {
     question: 'Who is counselling for?',
-    answer: 'Services are currently intended for adults and young adults aged 18–40. Counselling is offered online to clients in India and in person in Ahmedabad, Gujarat. Services are not currently offered to minors, people outside this age range, or international clients.',
+    answer: 'Services are currently intended for adults and young adults aged 18–40. Online counselling enquiries are welcome from clients in India and internationally; please enquire to confirm availability and suitability for your location. In-person counselling is available in Ahmedabad, Gujarat. Services are not currently offered to minors or people outside this age range.',
   },
   {
     question: 'Do you offer career counselling or job placement?',

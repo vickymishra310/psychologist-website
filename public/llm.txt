@@ -1,0 +1,11 @@
+# Nikitha Choudhary
+
+> Counselling and career guidance for adults and young adults, based in Ahmedabad, India. Online counselling enquiries are welcome from India and internationally; availability should be confirmed for each location.
+
+## Main pages
+- [Home](https://psychologist-website-puce.vercel.app/): Counselling and career guidance overview.
+- [About](https://psychologist-website-puce.vercel.app/about): Practitioner background and approach.
+- [Support areas](https://psychologist-website-puce.vercel.app/how-can-i-help): Counselling, emotional wellbeing, and career guidance services.
+- [FAQs](https://psychologist-website-puce.vercel.app/faqs): Answers about sessions and enquiries.
+- [Contact](https://psychologist-website-puce.vercel.app/contact): Enquire about services and availability.
+- [Blog](https://psychologist-website-puce.vercel.app/blog): Educational articles about anxiety, relationships, self-esteem, and career concerns.

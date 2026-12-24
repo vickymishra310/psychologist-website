@@ -123,7 +123,7 @@ export default function HowCanIHelp() {
           <Reveal>
             <div className="h-full rounded-4xl bg-cream-100 p-8 ring-1 ring-ink-900/[0.04]">
               <h3 className="text-h4">Online counselling</h3>
-              <p className="mt-3 leading-relaxed text-ink-700">Online counselling sessions are available for clients within India.</p>
+              <p className="mt-3 leading-relaxed text-ink-700">Online counselling enquiries are welcome from across India and internationally. Please enquire to confirm availability and suitability for your location.</p>
             </div>
           </Reveal>
           <Reveal delay={80}>

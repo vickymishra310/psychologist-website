@@ -33,7 +33,7 @@ export default function Terms() {
               <ul>
                 <li>Each counselling session lasts approximately 50 minutes unless otherwise communicated.</li>
                 <li>Career counselling supports career exploration, decision-making and guidance. It does not include job placement or recruitment.</li>
-                <li>Online counselling is available to clients within India. In-person counselling is available in Ahmedabad, Gujarat.</li>
+                <li>Online counselling enquiries are welcome from clients in India and internationally. Availability and suitability are confirmed based on the client’s location before booking. In-person counselling is available in Ahmedabad, Gujarat.</li>
                 <li>Services are currently intended for adults and young adults aged 18–40; services are not offered to minors or people outside this age range.</li>
                 <li>Counselling is collaborative, and outcomes cannot be guaranteed.</li>
               </ul>

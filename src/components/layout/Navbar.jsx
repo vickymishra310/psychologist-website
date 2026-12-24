@@ -54,7 +54,7 @@ export default function Navbar() {
         <Link to="/" className="group flex items-center gap-3" aria-label={`${site.name} — home`}>
           <img
             src="/brand-emblem.png"
-            alt=""
+            alt={`${site.name} logo`}
             className="h-11 w-11 rounded-2xl object-cover shadow-soft transition-transform duration-300 group-hover:scale-105"
           />
           <span className="flex flex-col leading-none">
