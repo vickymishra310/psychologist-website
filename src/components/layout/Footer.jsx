@@ -28,7 +28,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-5">
             <Link to="/" className="flex items-center gap-3" aria-label={`${site.name} — home`}>
-              <img src="/brand-emblem.png" alt={`${site.name} logo`} className="h-11 w-11 rounded-2xl object-cover" />
+              <img src="/nikitha-choudhary-logo.webp" alt={`${site.name} logo`} title={`${site.name} logo`} width={176} height={176} className="h-11 w-11 rounded-2xl object-cover" />
               <span className="flex flex-col leading-tight">
                 <span className="font-serif text-lg text-cream-50">{site.shortName}</span>
                 <span className="text-[0.65rem] uppercase tracking-[0.2em] text-sage-300">{site.role.split(' | ')[0]}</span>

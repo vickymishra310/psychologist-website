@@ -53,8 +53,11 @@ export default function Navbar() {
         {/* Logo */}
         <Link to="/" className="group flex items-center gap-3" aria-label={`${site.name} — home`}>
           <img
-            src="/brand-emblem.png"
+            src="/nikitha-choudhary-logo.webp"
             alt={`${site.name} logo`}
+            title={`${site.name} logo`}
+            width={176}
+            height={176}
             className="h-11 w-11 rounded-2xl object-cover shadow-soft transition-transform duration-300 group-hover:scale-105"
           />
           <span className="flex flex-col leading-none">

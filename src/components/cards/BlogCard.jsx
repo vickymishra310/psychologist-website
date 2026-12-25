@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Clock } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
+import { getImageDimensions, getResponsiveImageSrcSet, getResponsiveImageSource } from '@/lib/images';
 
 const categoryColors = {
   Anxiety: 'bg-lavender-100 text-lavender-600',
@@ -10,6 +11,7 @@ const categoryColors = {
 };
 
 export default function BlogCard({ post, featured = false }) {
+  const imageDimensions = getImageDimensions(post.image);
   return (
     <Reveal className="h-full">
       <Link
@@ -22,8 +24,14 @@ export default function BlogCard({ post, featured = false }) {
           <div className={`overflow-hidden ${featured ? 'aspect-[16/10] lg:h-full lg:aspect-auto' : 'aspect-[16/10]'}`}>
             <img
               src={post.image}
+              srcSet={getResponsiveImageSrcSet(post.image)}
+              sizes={featured ? '(max-width: 1024px) calc(100vw - 2rem), 42rem' : '(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 2rem), 30vw'}
               alt={post.title}
+              title={post.title}
+              width={imageDimensions.width}
+              height={imageDimensions.height}
               loading="lazy"
+              decoding="async"
               className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
             />
           </div>

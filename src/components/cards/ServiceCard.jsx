@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import Reveal from '@/components/ui/Reveal';
+import { getImageDimensions, getResponsiveImageSrcSet } from '@/lib/images';
 
 const accentMap = {
   lavender: { bg: 'bg-lavender-100', text: 'text-lavender-600', ring: 'group-hover:ring-lavender-300' },
@@ -13,6 +14,7 @@ const accentMap = {
 
 export default function ServiceCard({ service }) {
   const a = accentMap[service.accent];
+  const imageDimensions = getImageDimensions(service.image);
   return (
     <Reveal>
       <Link
@@ -22,8 +24,14 @@ export default function ServiceCard({ service }) {
         <div className="relative aspect-[16/10] overflow-hidden">
           <img
             src={service.image}
+            srcSet={getResponsiveImageSrcSet(service.image)}
+            sizes="(max-width: 640px) calc(100vw - 2rem), (max-width: 1024px) calc(50vw - 2rem), 30vw"
             alt={service.title}
+            title={service.title}
+            width={imageDimensions.width}
+            height={imageDimensions.height}
             loading="lazy"
+            decoding="async"
             className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-ink-900/30 via-transparent to-transparent" />

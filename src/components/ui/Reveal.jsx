@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 
-export default function Reveal({ children, className = '', delay = 0, as = 'div' }) {
+export default function Reveal({ children, className = '', delay = 0, as = 'div', eager = false }) {
   const ref = useRef(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(eager);
 
   useEffect(() => {
+    if (eager) return undefined;
     const el = ref.current;
     if (!el) return;
     const observer = new IntersectionObserver(
@@ -20,7 +21,7 @@ export default function Reveal({ children, className = '', delay = 0, as = 'div'
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [eager]);
 
   const Tag = as;
 

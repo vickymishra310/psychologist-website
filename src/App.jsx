@@ -1,22 +1,23 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import Layout from '@/components/layout/Layout';
 import { blogPosts } from '@/data/content';
 import { site } from '@/data/site';
 import Home from '@/pages/Home';
-import About from '@/pages/About';
-import HowCanIHelp from '@/pages/HowCanIHelp';
-import Blog from '@/pages/Blog';
-import BlogArticle from '@/pages/BlogArticle';
-import MyApproach from '@/pages/MyApproach';
-import Contact from '@/pages/Contact';
-import FAQs from '@/pages/FAQs';
-import PrivacyPolicy from '@/pages/PrivacyPolicy';
-import Terms from '@/pages/Terms';
-import Disclaimer from '@/pages/Disclaimer';
-import CookiePolicy from '@/pages/CookiePolicy';
-import ClientPolicies from '@/pages/ClientPolicies';
-import NotFound from '@/pages/NotFound';
+const About = lazy(() => import('@/pages/About'));
+const HowCanIHelp = lazy(() => import('@/pages/HowCanIHelp'));
+const Blog = lazy(() => import('@/pages/Blog'));
+const BlogArticle = lazy(() => import('@/pages/BlogArticle'));
+const MyApproach = lazy(() => import('@/pages/MyApproach'));
+const FAQs = lazy(() => import('@/pages/FAQs'));
+const PrivacyPolicy = lazy(() => import('@/pages/PrivacyPolicy'));
+const Terms = lazy(() => import('@/pages/Terms'));
+const Disclaimer = lazy(() => import('@/pages/Disclaimer'));
+const CookiePolicy = lazy(() => import('@/pages/CookiePolicy'));
+const ClientPolicies = lazy(() => import('@/pages/ClientPolicies'));
+const NotFound = lazy(() => import('@/pages/NotFound'));
+
+const Contact = lazy(() => import('@/pages/Contact'));
 
 const pageMetadata = {
   '/': {
@@ -96,23 +97,25 @@ export default function App() {
     <BrowserRouter>
       <RouteMetadata />
       <Layout>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/how-can-i-help" element={<HowCanIHelp />} />
-          <Route path="/blog" element={<Blog />} />
-          <Route path="/blog/:slug" element={<BlogArticle />} />
-          <Route path="/my-approach" element={<MyApproach />} />
-          <Route path="/testimonials" element={<Navigate to="/my-approach" replace />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/faqs" element={<FAQs />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/terms" element={<Terms />} />
-          <Route path="/disclaimer" element={<Disclaimer />} />
-          <Route path="/cookie-policy" element={<CookiePolicy />} />
-          <Route path="/client-policies" element={<ClientPolicies />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+        <Suspense fallback={<div className="min-h-[60vh] bg-cream-50" aria-hidden="true" />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/how-can-i-help" element={<HowCanIHelp />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:slug" element={<BlogArticle />} />
+            <Route path="/my-approach" element={<MyApproach />} />
+            <Route path="/testimonials" element={<Navigate to="/my-approach" replace />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/faqs" element={<FAQs />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/terms" element={<Terms />} />
+            <Route path="/disclaimer" element={<Disclaimer />} />
+            <Route path="/cookie-policy" element={<CookiePolicy />} />
+            <Route path="/client-policies" element={<ClientPolicies />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
       </Layout>
     </BrowserRouter>
   );

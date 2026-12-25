@@ -6,6 +6,7 @@ import CTASection from '@/components/sections/CTASection';
 import BlogCard from '@/components/cards/BlogCard';
 import { blogPosts } from '@/data/content';
 import { site } from '@/data/site';
+import { getImageDimensions, getResponsiveImageSrcSet } from '@/lib/images';
 
 const categoryColors = {
   Anxiety: 'bg-lavender-100 text-lavender-600',
@@ -19,6 +20,8 @@ export default function BlogArticle() {
   const post = blogPosts.find((p) => p.slug === slug);
 
   if (!post) return <Navigate to="/blog" replace />;
+
+  const imageDimensions = getImageDimensions(post.image);
 
   const related = blogPosts
     .filter((p) => p.slug !== post.slug && p.category === post.category)
@@ -67,7 +70,17 @@ export default function BlogArticle() {
       <section className="container-well py-10 lg:py-14">
         <Reveal>
           <div className="mx-auto max-w-4xl overflow-hidden rounded-5xl shadow-soft-lg">
-            <img src={post.image} alt={post.title} className="aspect-[16/8] w-full object-cover" />
+            <img
+              src={post.image}
+              srcSet={getResponsiveImageSrcSet(post.image)}
+              sizes="(max-width: 1024px) calc(100vw - 2rem), 56rem"
+              alt={post.title}
+              title={post.title}
+              width={imageDimensions.width}
+              height={imageDimensions.height}
+              fetchPriority="high"
+              className="aspect-[16/8] w-full object-cover"
+            />
           </div>
         </Reveal>
       </section>

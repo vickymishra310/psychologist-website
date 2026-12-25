@@ -8,11 +8,13 @@ import BlogCard from '@/components/cards/BlogCard';
 import CTASection from '@/components/sections/CTASection';
 import { services, blogPosts } from '@/data/content';
 import { site } from '@/data/site';
+import { getImageDimensions, getResponsiveImageSource, getResponsiveImageSrcSet } from '@/lib/images';
 
 const heroImage =
   '/home-hero-illustration.webp';
 const aboutImage =
   'https://images.pexels.com/photos/5998474/pexels-photo-5998474.jpeg?auto=compress&cs=tinysrgb&h=900&w=700';
+const aboutImageDimensions = getImageDimensions(aboutImage);
 
 const trustPoints = [
   { Icon: ShieldCheck, title: 'Confidential & safe', text: 'A private, judgment-free space held with care.' },
@@ -40,7 +42,7 @@ export default function Home() {
                   A calmer way forward
                 </span>
               </Reveal>
-              <Reveal delay={80}>
+              <Reveal delay={80} eager>
                 <h1 className="max-w-2xl text-display text-balance">
                   Counselling that{' '}
                   <span className="italic text-sage-600">meets</span> you where you are.
@@ -75,11 +77,15 @@ export default function Home() {
 
             </div>
 
-            <Reveal delay={180} className="relative self-center lg:-translate-y-2">
+            <Reveal delay={180} eager className="relative self-center lg:-translate-y-2">
               <div className="relative mx-auto max-w-[820px] ">
                 <img
                   src={heroImage}
                   alt="Illustration of a woman reflecting on her wellbeing at home"
+                  title="Illustration of a woman reflecting on her wellbeing at home"
+                  width={1536}
+                  height={1024}
+                  fetchPriority="high"
                   className="mx-auto block aspect-[3/2] w-full object-contain object-center"
                 />
                 {/* <div className="ml-auto mt-3 max-w-[240px] rounded-2xl bg-sage-700 px-4 py-3 text-cream-50 shadow-soft-lg sm:absolute sm:bottom-8 sm:right-8 sm:mt-0 sm:rounded-3xl sm:px-6 sm:py-5">
@@ -122,7 +128,18 @@ export default function Home() {
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
             <Reveal className="relative order-2 lg:order-1">
               <div className="overflow-hidden rounded-5xl shadow-soft-lg">
-                <img src={aboutImage} alt="Stock photograph for the counselling and wellbeing practice" className="aspect-[4/5] w-full object-cover" />
+                <img
+                  src={getResponsiveImageSource(aboutImage, 480)}
+                  srcSet={getResponsiveImageSrcSet(aboutImage)}
+                  sizes="(max-width: 640px) calc(100vw - 2rem), 50vw"
+                  alt="Stock photograph for the counselling and wellbeing practice"
+                  title="Counselling and wellbeing practice"
+                  width={aboutImageDimensions.width}
+                  height={aboutImageDimensions.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[4/5] w-full object-cover"
+                />
               </div>
               <div className="absolute -right-4 -top-4 hidden rounded-3xl bg-lavender-100 px-5 py-4 text-center shadow-soft sm:block">
                 <span className="font-serif text-3xl text-lavender-600">2+</span>

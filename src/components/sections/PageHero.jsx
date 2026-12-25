@@ -1,7 +1,9 @@
 import Reveal from '@/components/ui/Reveal';
+import { getImageDimensions, getResponsiveImageSrcSet } from '@/lib/images';
 
-export default function PageHero({ eyebrow, title, intro, image, align = 'center' }) {
+export default function PageHero({ eyebrow, title, intro, image, imageAlt = 'Illustrative counselling scene', align = 'center' }) {
   const centered = align === 'center';
+  const imageDimensions = image ? getImageDimensions(image) : null;
   return (
     <section className="relative overflow-hidden bg-cream-100 pt-32 pb-16 lg:pt-40 lg:pb-20">
       <div className="pointer-events-none absolute inset-0 bg-grain opacity-40" />
@@ -23,7 +25,17 @@ export default function PageHero({ eyebrow, title, intro, image, align = 'center
         {image && (
           <Reveal delay={200} className="mt-12">
             <div className="relative mx-auto max-w-4xl overflow-hidden rounded-5xl shadow-soft-lg">
-              <img src={image} alt="" className="aspect-[16/8] w-full object-cover" />
+              <img
+                src={image}
+                srcSet={getResponsiveImageSrcSet(image)}
+                sizes="(max-width: 1024px) calc(100vw - 2rem), 56rem"
+                alt={imageAlt}
+                title={imageAlt}
+                width={imageDimensions.width}
+                height={imageDimensions.height}
+                fetchPriority="high"
+                className="aspect-[16/8] w-full object-cover"
+              />
             </div>
           </Reveal>
         )}

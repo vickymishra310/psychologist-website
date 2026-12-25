@@ -7,6 +7,7 @@ import Reveal from '@/components/ui/Reveal';
 import Button from '@/components/ui/Button';
 import CTASection from '@/components/sections/CTASection';
 import { services } from '@/data/content';
+import { getImageDimensions, getResponsiveImageSrcSet } from '@/lib/images';
 
 const heroImage =
   'https://images.pexels.com/photos/6963537/pexels-photo-6963537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940';
@@ -47,21 +48,35 @@ export default function HowCanIHelp() {
         title="Support for the whole of you"
         intro="I offer individual and couples counselling, career guidance, and support for emotional wellbeing. Services are currently for adults and young adults aged 18–40."
         image={heroImage}
+        imageAlt="Illustrative counselling scene"
       />
 
       {/* Service detail sections */}
       <div className="flex flex-col">
-        {services.map((service, i) => (
-          <section
-            key={service.slug}
-            id={service.slug}
-            className={`scroll-mt-24 py-20 lg:py-28 ${i % 2 === 0 ? 'bg-cream-50' : 'bg-cream-100'}`}
-          >
+        {services.map((service, i) => {
+          const imageDimensions = getImageDimensions(service.image);
+          return (
+            <section
+              key={service.slug}
+              id={service.slug}
+              className={`scroll-mt-24 py-20 lg:py-28 ${i % 2 === 0 ? 'bg-cream-50' : 'bg-cream-100'}`}
+            >
             <div className="container-well">
               <div className={`grid items-center gap-12 lg:grid-cols-2 lg:gap-16 ${i % 2 === 1 ? 'lg:[direction:rtl]' : ''}`}>
                 <Reveal className="[direction:ltr]">
                   <div className="relative overflow-hidden rounded-5xl shadow-soft-lg">
-                    <img src={service.image} alt={service.title} className="aspect-[4/3] w-full object-cover" />
+                    <img
+                      src={service.image}
+                      srcSet={getResponsiveImageSrcSet(service.image)}
+                      sizes="(max-width: 1024px) calc(100vw - 2rem), 48vw"
+                      alt={service.title}
+                      title={service.title}
+                      width={imageDimensions.width}
+                      height={imageDimensions.height}
+                      loading="lazy"
+                      decoding="async"
+                      className="aspect-[4/3] w-full object-cover"
+                    />
                     <span className={`absolute left-5 top-5 rounded-full ${accentBg[service.accent]} px-4 py-1.5 text-xs font-medium ${accentText[service.accent]}`}>
                       {service.tagline}
                     </span>
@@ -109,8 +124,9 @@ export default function HowCanIHelp() {
                 </div>
               </div>
             </div>
-          </section>
-        ))}
+            </section>
+          );
+        })}
       </div>
 
       <section className="container-well py-20 lg:py-28">
