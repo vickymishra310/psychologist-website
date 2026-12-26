@@ -84,6 +84,15 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={() => window.dispatchEvent(new Event('site:open-cookie-settings'))}
+                  className="text-left text-sm text-cream-200/70 underline decoration-transparent underline-offset-4 transition-all hover:text-cream-50 hover:decoration-sage-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-300"
+                >
+                  Cookie settings
+                </button>
+              </li>
             </ul>
           </div>
 

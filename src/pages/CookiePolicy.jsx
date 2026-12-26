@@ -14,8 +14,8 @@ export default function CookiePolicy() {
           body: (
             <p>
               Cookies are small text files that websites can save in your browser. This website does
-              not currently set cookies or load an analytics script. The cookie notice uses browser
-              local storage to remember that you dismissed it; this value stays on your device.
+              not currently use optional cookies. It stores your cookie notice selection in browser
+              local storage so the notice does not keep appearing after you accept or dismiss it.
             </p>
           ),
         },
@@ -24,9 +24,9 @@ export default function CookiePolicy() {
           body: (
             <>
               <ul>
-                <li><strong>Cookies:</strong> none are currently set by the website.</li>
-                <li><strong>Notice preference:</strong> a single local-storage value records whether you dismissed the cookie notice.</li>
-                <li><strong>Analytics:</strong> no analytics script is currently included in the website code.</li>
+                <li><strong>Optional cookies:</strong> none are currently used by the website.</li>
+                <li><strong>Notice preference:</strong> browser local storage records whether you accepted, dismissed, or saved the notice settings.</li>
+                <li><strong>Vercel Web Analytics:</strong> when enabled for the deployment, Vercel says its analytics does not use cookies.</li>
               </ul>
               <p>The site does not currently use advertising cookies or third-party tracking cookies.</p>
             </>
@@ -37,9 +37,10 @@ export default function CookiePolicy() {
           body: (
             <>
               <p>
-                You can delete the saved notice preference or block local storage through your browser
-                settings. The website pages and contact links can still be used if local storage is
-                blocked; the notice may appear again on a later visit.
+                Use the Cookie settings button in the footer to reopen this notice and review the
+                current options. You can also delete the saved notice preference or block local storage
+                through your browser settings. If local storage is blocked, the notice may appear again
+                on a later visit.
               </p>
               <p>
                 For guidance on managing cookies in your browser, visit the help section of your browser
@@ -52,9 +53,11 @@ export default function CookiePolicy() {
           heading: 'Analytics',
           body: (
             <p>
-              Vercel Web Analytics is not currently integrated in this website’s source code. If it is
-              added later, this policy should be updated to describe the data collected and how visitors
-              can manage that choice before analytics is enabled.
+              Vercel Web Analytics may collect aggregated page-view and device information when it is
+              enabled for the deployment. Vercel states that Web Analytics does not use cookies. The
+              cookie settings on this site manage the notice preference stored in your browser; they do
+              not enable or disable Vercel Web Analytics. See Vercel’s{' '}
+              <a href="https://vercel.com/docs/analytics/privacy-policy" className="link-quiet" target="_blank" rel="noopener noreferrer">Analytics privacy information</a>.
             </p>
           ),
         },

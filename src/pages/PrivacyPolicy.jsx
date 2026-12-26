@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
         {
           heading: 'Analytics and browser storage',
           body: (
-            <p>The current website source code does not include an analytics script or set cookies. It stores a local browser preference when you dismiss the cookie notice. See the <a href="/cookie-policy" className="link-quiet">Cookie Policy</a> for details.</p>
+            <p>The website stores your cookie-notice choice in browser local storage and does not currently use optional cookies. Vercel Web Analytics, when enabled for the deployment, does not use cookies according to Vercel. See the <a href="/cookie-policy" className="link-quiet">Cookie Policy</a> for details.</p>
           ),
         },
         {
